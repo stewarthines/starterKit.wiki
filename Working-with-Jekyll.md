@@ -1,5 +1,8 @@
 # Using Jekyll
-- In the `config.yml` add the BaseURL
+### BaseURL
+BaseURL is the GH Pages URL. This ensures that file paths are relative to wherever the site is being served. 
+- Set the `BaseURL` in `config.yml`
+- Use `baseURL` by like this: `{{site.baseurl}}`
 - To start the server run `jekyll serve --watch --baseurl ""` 
 # Deploying to GH-Pages
 - 
