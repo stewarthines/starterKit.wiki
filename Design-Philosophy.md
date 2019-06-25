@@ -1,3 +1,4 @@
+# Principals 
 ### 1. Clarity
 Eliminate ambiguity. Enable people to see, understand, and act with confidence.
 ### 2. Efficiency
@@ -7,4 +8,4 @@ Create familiarity and strengthen intuition by applying the same solution to the
 ### 4. Beauty
 Demonstrate respect for people’s time and attention through thoughtful and elegant craftsmanship.
 
-# Working With Figma
+# Design Rules
