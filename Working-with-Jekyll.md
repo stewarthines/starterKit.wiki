@@ -4,7 +4,7 @@ BaseURL is the GH Pages URL. This ensures that file paths are relative to wherev
 - Set the `BaseURL` in `config.yml`
 - Use `baseURL` by like this: `{{site.baseurl}}`
 - To start the server run `jekyll serve --watch --baseurl ""` 
- - This resets `baseURL` to nothing. This means that it works locally and when you push it to GitHub it will work appropriately. 
+  - This resets `baseURL` to nothing. This means that it works locally and when you push it to GitHub it will work appropriately. 
 # Deploying to GH-Pages
 - 
 # Resources
