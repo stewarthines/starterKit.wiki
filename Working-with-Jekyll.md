@@ -5,6 +5,9 @@ BaseURL is the GH Pages URL. This ensures that file paths are relative to wherev
 - Use `baseURL` by like this: `{{site.baseurl}}`
 - To start the server run `jekyll serve --watch --baseurl ""` 
   - This resets `baseURL` to nothing. This means that it works locally and when you push it to GitHub it will work appropriately. 
+### CodeKit + Jekyll
+- set CodeKit to use an external server
+- in `config.yml` add `config.codekit3` to the list of excluded files. 
 # Deploying to GH-Pages
 - 
 # Resources
