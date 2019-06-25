@@ -1,1 +1,3 @@
-All about Design
+# Design Philosophy
+
+# Figma
